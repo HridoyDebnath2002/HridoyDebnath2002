@@ -9,7 +9,7 @@
 I'm a Software Quality Assurance Engineer with a focus on web and ERP application testing. I enjoy understanding business workflows, finding edge cases, and making software more reliable for its users.
 
 - **Functional testing:** test scenarios, test cases, regression testing, and defect reporting
-- **Test automation:** Python and Selenium
+- **Test automation:** Python, Selenium, Playwright, and pytest
 - **Database testing:** SQL and Microsoft SQL Server
 - **Continuous learning:** Python automation, API testing, and application security fundamentals
 
@@ -23,7 +23,7 @@ I'm a Software Quality Assurance Engineer with a focus on web and ERP applicatio
 
 ## Tools & technologies
 
-`Python` · `Selenium` · `SQL Server` · `Git` · `GitHub`
+`Python` · `Selenium` · `Playwright` · `pytest` · `SQL Server` · `Git` · `GitHub`
 
 ## What I'm building toward
 
