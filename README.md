@@ -1,11 +1,7 @@
 <p align="center">
   <img src="assets/profile-banner.svg" width="100%" alt="Hridoy Debnath — SQA Engineer"/>
 </p>
-<h1 align="center">Hridoy Debnath</h1>
 <p align="center"><b>SQA Engineer</b> · ERP Testing · Test Automation · Database Validation</p>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1400&color=168B83&center=true&vCenter=true&width=650&lines=Testing+business+workflows;Building+maintainable+automation;Validating+data+with+SQL" alt="Testing business workflows, building automation and validating data"/>
-</p>
 <p align="center">
   <a href="https://github.com/HridoyDebnath2002?tab=repositories"><img src="https://img.shields.io/badge/Explore_projects-172B4D?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/></a>
   <img src="https://img.shields.io/badge/Bangladesh-087F72?style=for-the-badge" alt="Bangladesh"/>
@@ -19,7 +15,7 @@
 
 ## About me
 
-I work in software quality assurance, with a focus on ERP applications and the business rules behind them. I use SQL to investigate data discrepancies and Python to make repetitive testing tasks easier. My goal is to make defects reproducible, test coverage meaningful and releases more reliable.
+I'm an SQA Engineer working with ERP applications. Most of my work involves testing sales, collections, inventory and accounts, checking dealer balances and investigating data discrepancies in SQL Server. I also keep a few Python and Selenium practice projects here.
 
 ## Quality engineering
 
@@ -93,18 +89,16 @@ ERP and application security demonstration projects are also in development. Por
 
 ## Contribution snake
 
-The daily contribution animation will be available after the generation workflow succeeds. [Workflow status](https://github.com/HridoyDebnath2002/HridoyDebnath2002/actions/workflows/contribution-snake.yml).
+[Daily contribution animation workflow](https://github.com/HridoyDebnath2002/HridoyDebnath2002/actions/workflows/contribution-snake.yml).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HridoyDebnath2002/HridoyDebnath2002/output/github-snake-dark.svg"/>
-  <img alt="Contribution snake (pending first successful generation)" src="https://raw.githubusercontent.com/HridoyDebnath2002/HridoyDebnath2002/output/github-snake.svg"/>
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/HridoyDebnath2002/HridoyDebnath2002/output/github-snake.svg"/>
 </picture>
 
 ## Portfolio and CV
 
-[Portfolio website source](docs/index.html) · [Downloadable HTML CV draft](docs/cv.html)
-
-Website deployment and final CV details are pending. The CV can be printed to PDF from a browser once published.
+[Personal portfolio](https://hridoydebnath2002.github.io/HridoyDebnath2002/) · [CV draft](https://hridoydebnath2002.github.io/HridoyDebnath2002/cv.html)
 
 ## Connect
 
@@ -114,4 +108,4 @@ Website deployment and final CV details are pending. The CV can be printed to PD
 
 ---
 
-<p align="center"><em>Quality starts with understanding the system.</em></p>
+
