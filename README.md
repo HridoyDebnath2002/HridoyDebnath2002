@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Hridoy Debnath</h1>
-<h3 align="center">Senior Software Quality Assurance Engineer</h3>
+<h3 align="center">Software Quality Assurance Engineer</h3>
 <p align="center">ERP Quality Engineering | Test Automation | Database Testing</p>
 <p align="center">
   <a href="https://github.com/HridoyDebnath2002?tab=repositories"><img src="https://img.shields.io/badge/GitHub-My%20Projects-181717?style=for-the-badge&logo=github" alt="GitHub projects"/></a>
