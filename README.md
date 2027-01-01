@@ -85,6 +85,21 @@ ERP and application security demonstration projects are also in development. Por
 
 <sub>Activity cards reflect available public GitHub data, not professional proficiency. GitHub's native contribution graph remains available on the profile.</sub>
 
+## Contribution snake
+
+The daily contribution animation will be available after the generation workflow succeeds. [Workflow status](https://github.com/HridoyDebnath2002/HridoyDebnath2002/actions/workflows/contribution-snake.yml).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HridoyDebnath2002/HridoyDebnath2002/output/github-snake-dark.svg"/>
+  <img alt="Contribution snake (pending first successful generation)" src="https://raw.githubusercontent.com/HridoyDebnath2002/HridoyDebnath2002/output/github-snake.svg"/>
+</picture>
+
+## Portfolio and CV
+
+[Portfolio website source](docs/index.html) · [Downloadable HTML CV draft](docs/cv.html)
+
+Website deployment and final CV details are pending. The CV can be printed to PDF from a browser once published.
+
 ## Connect
 
 [GitHub](https://github.com/HridoyDebnath2002) · [All repositories](https://github.com/HridoyDebnath2002?tab=repositories)
