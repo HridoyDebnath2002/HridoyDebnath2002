@@ -11,6 +11,12 @@
   <img src="https://img.shields.io/badge/Bangladesh-087F72?style=for-the-badge" alt="Bangladesh"/>
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/hridoy-debnath/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:hridoydebnath111@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
+  <a href="https://www.facebook.com/hridoydebnath.2002/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook"/></a>
+</p>
+
 ## About me
 
 I work in software quality assurance, with a focus on ERP applications and the business rules behind them. I use SQL to investigate data discrepancies and Python to make repetitive testing tasks easier. My goal is to make defects reproducible, test coverage meaningful and releases more reliable.
@@ -101,6 +107,8 @@ The daily contribution animation will be available after the generation workflow
 Website deployment and final CV details are pending. The CV can be printed to PDF from a browser once published.
 
 ## Connect
+
+[LinkedIn](https://www.linkedin.com/in/hridoy-debnath/) · [Email](mailto:hridoydebnath111@gmail.com) · [Facebook](https://www.facebook.com/hridoydebnath.2002/)
 
 [GitHub](https://github.com/HridoyDebnath2002) · [All repositories](https://github.com/HridoyDebnath2002?tab=repositories)
 
